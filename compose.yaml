@@ -1,0 +1,14 @@
+services:
+  main:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8820:3000"
+  test:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8821:3000"
+      
